@@ -1,0 +1,61 @@
+/* rgb(42,187,155); original color use as background */
+/* rgb(21, 93, 77); darken color */
+/* rgb(98,235,202); light color */
+:root {
+    --color-main: #0b7a3b;/* main color */
+    --coler-black: rgb(45, 45, 45); /* not so black */
+    --coler-white: rgb(226, 226, 226); /* not so white */
+}
+
+body {
+    font-family: 'Montserrat';
+    font-size: 16px;
+    height: 100vh;
+    background-color: #3e3e3e;
+    color: var(--coler-white);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+}
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.title {
+    font-size: 3vh;
+    font-weight: 900;
+    color: var(--coler-white);
+}
+.logo img {
+    margin: auto;
+    width: 15vh;
+    height: auto;
+}
+.description {
+    font-size: 1.5vh;
+    font-weight: 700;
+    width: 80%;
+    margin: auto;
+    color: var(--coler-white);
+}
+.start {
+    width: 50%;
+}
+.start button {
+    width: 100%;
+    background-color: var(--color-main);
+    height: 100px;
+    border-radius: 10px;
+    font-size: 2vh;
+    color: var(--coler-white);
+    border: none;
+}
+
